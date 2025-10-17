@@ -1,0 +1,6 @@
+review,sentiment,clean_text,word_count
+This movie was great!,positive,this movie was great,4
+Terrible film.,negative,terrible film,2
+Average acting but good plot.,neutral,average acting but good plot,5
+Loved the cinematography and music!,positive,loved the cinematography and music,5
+Boring and too long.,negative,boring and too long,4
